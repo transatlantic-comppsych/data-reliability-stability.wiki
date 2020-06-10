@@ -15,7 +15,7 @@ pip install reliability-stability:
 Package can be imported into python file as:
 
 ```
->>> import reliability_stability_pkg
+>>> import reliability_stability
 ```
 
 Import other necessary packages:
